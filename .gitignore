@@ -1,0 +1,6 @@
+/target
+*.lock
+.DS_Store
+*.log
+/test-results
+node_modules/
